@@ -1,0 +1,2 @@
+![](https://github.com/oliviertrg/Ecomercial-Fastapi-Microservices/blob/main/blank%20diagram%20-%20copy%201%20(1).JPG)
+![](https://github.com/oliviertrg/Ecomercial-Fastapi-Microservices/blob/main/Screenshot%20from%202023-06-28%2012-23-32.png)
